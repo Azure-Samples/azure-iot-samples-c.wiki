@@ -1,4 +1,4 @@
-# Use apt-get to create a C device client project on Ubuntu
+# Use apt-get to Create a C Device Client Library Project on Ubuntu
 
 This document describes how to create a program that uses the *azure-iot-sdk-c-dev* package on Ubuntu versions 15.04  and 15.10. The package contains the binaries you need to build an IoT Hub client application using C. The document describes how to install the package using **apt-get** and then build an application using **CMake**.
 
